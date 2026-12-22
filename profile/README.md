@@ -14,7 +14,7 @@
 I design, build, and ship production cloud and AI systems on **Azure**: infrastructure as code, CI/CD, RAG and multi-agent applications, and the security and observability that keep them running. Before engineering I spent 20 years in technology and capital equipment sales and management — I can sit with a customer's team in the morning and ship their prototype in the afternoon.
 
 > [!NOTE]
-> **About this org:** Most of my production code lives in **60+ private client and company repositories** (OSH Proterie, Preppio.ai, Spotlight Labs, and RNO Labs). I'm publishing a focused public portfolio of cloud, AI, and agentic-tooling repositories here — all built on public or synthetic data.
+> **About this org:** Most of my production code lives in **60+ private client and company repositories** ([OSH Proterie](https://oshproterie.com/?utm_source=github&utm_medium=profile&utm_campaign=org_profile&utm_content=readme_link), [Preppio.ai](https://preppio.ai/?utm_source=github&utm_medium=profile&utm_campaign=org_profile&utm_content=readme_link), Spotlight Labs, and [RNO Labs](https://rnolabs.com/?utm_source=github&utm_medium=profile&utm_campaign=org_profile&utm_content=readme_link)). I'm publishing a focused public portfolio of cloud, AI, and agentic-tooling repositories here — all built on public or synthetic data.
 
 ### What I Build
 
