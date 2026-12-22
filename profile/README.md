@@ -1,7 +1,6 @@
 <div align="left">
 
-# Jon Doidge
-### Cloud & AI Engineer · Forward Deployed & Production Architecture
+![Jon Doidge — Cloud & AI Engineer](./banner.svg)
 
 [![Website](https://img.shields.io/badge/jondoidge.com-C26B3C?style=for-the-badge&logo=safari&logoColor=white)](https://www.jondoidge.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-15130F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jondoidge)
