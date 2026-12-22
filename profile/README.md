@@ -2,7 +2,7 @@
 
 ![Jon Doidge — Cloud & AI Engineer](./banner.svg)
 
-[![Website](https://img.shields.io/badge/jondoidge.com-C26B3C?style=for-the-badge&logo=safari&logoColor=white)](https://www.jondoidge.com)
+[![Website](https://img.shields.io/badge/jondoidge.com-C26B3C?style=for-the-badge&logo=safari&logoColor=white)]([https://www.jondoidge.com](https://www.jondoidge.com/?utm_source=github&utm_medium=profile&utm_campaign=org_profile&utm_content=readme_button))
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-15130F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jondoidge)
 [![Email](https://img.shields.io/badge/Email-15130F?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:jon@jondoidge.com)
 ![Location](https://img.shields.io/badge/Reno%2C%20NV%20%C2%B7%20Remote%20US-3A352E?style=for-the-badge)
