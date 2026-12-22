@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15130F"/>
+      <stop offset="60%" stop-color="#1B1813"/>
+      <stop offset="100%" stop-color="#12100C"/>
+    </linearGradient>
+    <radialGradient id="emberGlow" cx="85%" cy="18%" r="55%" fx="85%" fy="18%">
+      <stop offset="0%" stop-color="#C26B3C" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#9A4E24" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#15130F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emberGlowLeft" cx="12%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#C26B3C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#15130F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C26B3C"/>
+      <stop offset="65%" stop-color="#9A4E24"/>
+      <stop offset="100%" stop-color="#C26B3C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base card -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="url(#bg)" stroke="#2E2923" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="url(#emberGlow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="url(#emberGlowLeft)"/>
+
+  <!-- Subtle top ember hairline -->
+  <rect x="56" y="0" width="220" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Subtle architectural node lines on right background -->
+  <g stroke="#C26B3C" stroke-opacity="0.16" stroke-width="1">
+    <line x1="740" y1="54" x2="1144" y2="54"/>
+    <circle cx="740" cy="54" r="3" fill="#C26B3C" fill-opacity="0.5"/>
+    <circle cx="1144" cy="54" r="3" fill="#C26B3C" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Left column: Identity -->
+  <!-- Eyebrow pill -->
+  <rect x="56" y="42" width="10" height="10" rx="5" fill="#C26B3C"/>
+  <text x="76" y="51" fill="#C26B3C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2">RENO, NV  ·  REMOTE US  ·  CLOUD &amp; AI ARCHITECTURE</text>
+
+  <!-- Name -->
+  <text x="54" y="128" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="-0.5">Jon Doidge</text>
+
+  <!-- Tagline -->
+  <text x="56" y="168" fill="#D4CCC0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Production Azure, RAG &amp; Multi-Agent Systems</text>
+  <text x="56" y="196" fill="#9E9588" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Forward Deployed Engineering · Customer Discovery to Production Code</text>
+
+  <!-- Bottom link strip -->
+  <line x1="56" y1="234" x2="660" y2="234" stroke="#2E2923" stroke-width="1"/>
+  <text x="56" y="268" fill="#C26B3C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.4">jondoidge.com</text>
+  <text x="166" y="268" fill="#4E463C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">/</text>
+  <text x="182" y="268" fill="#BFB6A8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">linkedin.com/in/jondoidge</text>
+  <text x="366" y="268" fill="#4E463C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">/</text>
+  <text x="382" y="268" fill="#BFB6A8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">jon@jondoidge.com</text>
+
+  <!-- Right column: 3 Proof Metric Cards -->
+  <!-- Card 1 -->
+  <g transform="translate(740, 76)">
+    <rect x="0" y="0" width="194" height="96" rx="10" fill="#1F1B16" fill-opacity="0.92" stroke="#332D26" stroke-width="1"/>
+    <rect x="16" y="0" width="44" height="2.5" rx="1" fill="#C26B3C"/>
+    <text x="18" y="46" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">21,300+</text>
+    <text x="18" y="68" fill="#C26B3C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1">QDRANT VECTOR CHUNKS</text>
+    <text x="18" y="84" fill="#8C8377" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Production Regulatory RAG</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(950, 76)">
+    <rect x="0" y="0" width="194" height="96" rx="10" fill="#1F1B16" fill-opacity="0.92" stroke="#332D26" stroke-width="1"/>
+    <rect x="16" y="0" width="44" height="2.5" rx="1" fill="#C26B3C"/>
+    <text x="18" y="46" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">40–50</text>
+    <text x="18" y="68" fill="#C26B3C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1">USAF FIELD ENDPOINTS</text>
+    <text x="18" y="84" fill="#8C8377" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">150–200 Pilots · 1,000s Sorties</text>
+  </g>
+
+  <!-- Card 3 (full-width bottom right) -->
+  <g transform="translate(740, 186)">
+    <rect x="0" y="0" width="404" height="88" rx="10" fill="#1F1B16" fill-opacity="0.92" stroke="#332D26" stroke-width="1"/>
+    <rect x="16" y="0" width="60" height="2.5" rx="1" fill="#C26B3C"/>
+    <text x="18" y="43" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700">50,000+ Questions</text>
+    <text x="386" y="41" text-anchor="end" fill="#C26B3C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">85%+ 1st-Pass</text>
+    <text x="18" y="68" fill="#9E9588" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2">Multi-Agent QA &amp; Eval Pipeline · 33 Cert Exams · 60+ Private Repos</text>
+  </g>
+</svg>
